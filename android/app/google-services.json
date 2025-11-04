@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "64416974652",
+    "firebase_url": "https://fluttix-39aef.firebaseio.com",
+    "project_id": "fluttix-39aef",
+    "storage_bucket": "fluttix-39aef.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64416974652:android:1e7c9669eb13e7a54b4039",
+        "android_client_info": {
+          "package_name": "com.example.favorite_food"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdJgUlhEphmzBjemLyU8VW7sxK5edm580"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
